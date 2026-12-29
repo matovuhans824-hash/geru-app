@@ -1,6 +1,6 @@
 {
   "framework": "vite",
-  "buildCommand": "npm run build",
+  "buildCommand": "npm install --include=dev && npx vite build",
   "installCommand": "npm install --include=dev",
   "outputDirectory": "dist"
 }
